@@ -1,0 +1,13 @@
+# Backend
+avenir-begal-backend/target/
+avenir-begal-backend/src/main/resources/application.properties
+
+# Frontend Angular
+avenir-begal-frontend/node_modules/
+avenir-begal-frontend/dist/
+avenir-begal-frontend/.angular/
+
+# IDE
+.idea/
+*.iml
+.vscode/
